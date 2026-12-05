@@ -1,9 +1,9 @@
 {
  "mod": {
   "file": "ongiclient-0.1.0.jar",
-  "sha1": "7bedace4e815ca00984745b723aabd28d450fc05",
-  "size": 1781291,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/7bedace4e815ca00984745b723aabd28d450fc05/ongiclient-0.1.0.jar"
+  "sha1": "661f86b8151fbbe5aa2ebcd7bed3a7b80f7b3f12",
+  "size": 1727411,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/661f86b8151fbbe5aa2ebcd7bed3a7b80f7b3f12/ongiclient-0.1.0.jar"
  },
  "modpack": {
   "formatVersion": 1,
@@ -118,19 +118,19 @@
     "fileSize": 643128
    },
    {
-    "path": "mods/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar",
+    "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
     "hashes": {
-     "sha1": "4357b4d19fab818780c94f0e43dad1cc931634b2",
-     "sha512": "d14b32d3fd143a06514d6ad388eee11e9d657c84e1a937aaf8d033b1137fb43ef8b05cff1011a994cc42f3106823c51234f8bc18d72bb05bc317a20ea83c50ed"
+     "sha1": "2975f421a148cc2bee70db15ca97ed2bbde07126",
+     "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/uCdwusMi/versions/9w34y8ai/DistantHorizons-3.3.3-1.21.1-fabric-neoforge.jar"
+     "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
     ],
-    "fileSize": 28289212
+    "fileSize": 31246038
    },
    {
     "path": "mods/e4mc-neoforge-6.2.3.jar",
@@ -223,19 +223,19 @@
     "fileSize": 1868196
    },
    {
-    "path": "shaderpacks/ComplementaryReimagined_r5.10.zip",
+    "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
     "hashes": {
-     "sha1": "ce5f303920c12f858c6b4c27a521fe7a1ba70aea",
-     "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d"
+     "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+     "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip"
+     "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip"
     ],
-    "fileSize": 567387
+    "fileSize": 567666
    },
    {
     "path": "resourcepacks/Optimum Realism R4.2.2 64x 4.2.1.zip",
@@ -283,19 +283,19 @@
     "fileSize": 84815086
    },
    {
-    "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
+    "path": "mods/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar",
     "hashes": {
-     "sha1": "820f9d39efac80b25feb72639dc35e21c748fe71",
-     "sha512": "d74fd6ce38cd353ef2f67f8def10483cf2e6a63d4f7a2e2ade56e16d213102a289c78c102a9f842c0772bd2497be5ea029ff1ddff798463ae1692bcef497f263"
+     "sha1": "52d236cd4c7756544578e1a1e439f088a0d3837c",
+     "sha512": "e1c766c221132a5ccadd4a6b6edbef1d2181eed799029cd73a7bf36a42bf55d94f228008fb15d6a28c16b955627002ddf20fa08bee2354f54a0012a5c756e5f1"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/OsZiaDHq/versions/addF5vig/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar"
+     "https://cdn.modrinth.com/data/OsZiaDHq/versions/LjSfJJpW/CreativeCore_NEOFORGE_v2.13.57_mc1.21.1.jar"
     ],
-    "fileSize": 1240248
+    "fileSize": 1240330
    },
    {
     "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
@@ -320,9 +320,9 @@
  },
  "world": {
   "file": "ongi-host-world.zip",
-  "sha1": "bb685d40adb62f6e2801ce7c686c3058ba724e1f",
-  "size": 27065839,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/bb685d40adb62f6e2801ce7c686c3058ba724e1f/ongi-host-world.zip"
+  "sha1": "0fe1fe41190937f90ad356cc1e3f042ffcc6efd3",
+  "size": 27369632,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/0fe1fe41190937f90ad356cc1e3f042ffcc6efd3/ongi-host-world.zip"
  },
  "extra": [
   {
@@ -332,5 +332,5 @@
    "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/e46eb138fbb13a12f37154fb4ec407d64b326475/framework-neoforge-1.21.1-0.13.11.jar"
   }
  ],
- "published": "2026-11-28T11:00:21.833Z"
+ "published": "2026-12-05T02:27:19.714Z"
 }
