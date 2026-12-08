@@ -1,9 +1,9 @@
 {
  "mod": {
   "file": "ongiclient-0.1.0.jar",
-  "sha1": "82da2598ab53b6df9a1faa675b6fe9d561129294",
-  "size": 1751423,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/82da2598ab53b6df9a1faa675b6fe9d561129294/ongiclient-0.1.0.jar"
+  "sha1": "429f80943db9ade419d85dacba813e98710361fc",
+  "size": 1751431,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/429f80943db9ade419d85dacba813e98710361fc/ongiclient-0.1.0.jar"
  },
  "modpack": {
   "formatVersion": 1,
@@ -13,34 +13,34 @@
   "summary": "ONGI ROYAL battle royale client (TaCZ guns)",
   "files": [
    {
-    "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
+    "path": "mods/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar",
     "hashes": {
-     "sha1": "760cfbbd52783213567d4d7b167caafd1654854b",
-     "sha512": "cd14c1a2711164353c400e620459ca82f3f890e641789e79fa3710eea727973b36a09ec7330652fd52cf92664c7bd867e3df49fadb390da052df0c136b658349"
+     "sha1": "8237c346cb4c4f5ef34e489d11fca1c4deae0753",
+     "sha512": "f234fc10d5b36f32a0b3aabbfeb0d3e0e749cebf558e5115356d009622274d6a558933e3d386005cb251ac637eb103a0c072a952dec5399ed1a1d554ada1bf40"
     },
     "env": {
      "client": "required",
      "server": "required"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/SzzJttH8/versions/tJiZL0He/tacz-neoforge-1.21.1-1.2.0-hotfix.jar"
+     "https://cdn.modrinth.com/data/SzzJttH8/versions/ynVt8gti/tacz-neoforge-1.21.1-1.2.0-hotfix2.jar"
     ],
-    "fileSize": 68558038
+    "fileSize": 68563537
    },
    {
-    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "path": "mods/sodium-neoforge-0.8.14+mc1.21.1.jar",
     "hashes": {
-     "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
-     "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390"
+     "sha1": "5d6abdfe878164349caf0d5686c5e26da61fd22a",
+     "sha512": "209e11980c8146f32cbda826baf74c441c39ec192fad56b7d435e0eda97aacede688bf980ad274d950e75d065cfbfd8f7ad7b919a61929fb8505ff21f2f1d948"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+     "https://cdn.modrinth.com/data/AANobbMI/versions/EC6PqiQw/sodium-neoforge-0.8.14%2Bmc1.21.1.jar"
     ],
-    "fileSize": 1292934
+    "fileSize": 1298422
    },
    {
     "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -332,5 +332,5 @@
    "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/e46eb138fbb13a12f37154fb4ec407d64b326475/framework-neoforge-1.21.1-0.13.11.jar"
   }
  ],
- "published": "2026-12-07T05:37:50.344Z"
+ "published": "2026-12-08T06:59:35.224Z"
 }
