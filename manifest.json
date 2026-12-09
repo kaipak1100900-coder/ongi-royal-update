@@ -1,9 +1,9 @@
 {
  "mod": {
   "file": "ongiclient-0.1.0.jar",
-  "sha1": "532ccef6ba84f53d1776a83c870557a141e71635",
-  "size": 2704661,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/532ccef6ba84f53d1776a83c870557a141e71635/ongiclient-0.1.0.jar"
+  "sha1": "3342b020e8297d8bd6ec94b1b41b55d18d5e63ec",
+  "size": 2723710,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/3342b020e8297d8bd6ec94b1b41b55d18d5e63ec/ongiclient-0.1.0.jar"
  },
  "modpack": {
   "formatVersion": 1,
@@ -28,19 +28,19 @@
     "fileSize": 68563537
    },
    {
-    "path": "mods/sodium-neoforge-0.8.14+mc1.21.1.jar",
+    "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
     "hashes": {
-     "sha1": "5d6abdfe878164349caf0d5686c5e26da61fd22a",
-     "sha512": "209e11980c8146f32cbda826baf74c441c39ec192fad56b7d435e0eda97aacede688bf980ad274d950e75d065cfbfd8f7ad7b919a61929fb8505ff21f2f1d948"
+     "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+     "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/AANobbMI/versions/EC6PqiQw/sodium-neoforge-0.8.14%2Bmc1.21.1.jar"
+     "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
     ],
-    "fileSize": 1298422
+    "fileSize": 1298426
    },
    {
     "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -58,19 +58,19 @@
     "fileSize": 2540723
    },
    {
-    "path": "mods/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+    "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
     "hashes": {
-     "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
-     "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa"
+     "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+     "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+     "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
     ],
-    "fileSize": 1524256
+    "fileSize": 1526850
    },
    {
     "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -118,19 +118,19 @@
     "fileSize": 643128
    },
    {
-    "path": "mods/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar",
+    "path": "mods/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar",
     "hashes": {
-     "sha1": "2975f421a148cc2bee70db15ca97ed2bbde07126",
-     "sha512": "e2b075a4f5279c15bd221ec4ed146b62e1c71977af653706a6891dddd3644864779603cafda6f93be97ec9d7e274b6dcc224e5b0a9ba8774b55ad0ae58e281a6"
+     "sha1": "6646ca07ee59ceb2545d3301e396a100401f4537",
+     "sha512": "42c3f6ccb2b29f32e6c11d148dc5c2dae1e88df5571968807d089187ba765eee01b20d201bb0771054a731011c680820b29865ad38a7a57c77c0a04fcc236935"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/uCdwusMi/versions/NDESCE0g/DistantHorizons-3.4.0-1.21.1-fabric-neoforge.jar"
+     "https://cdn.modrinth.com/data/uCdwusMi/versions/BoqqUsRP/DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar"
     ],
-    "fileSize": 31246038
+    "fileSize": 30175105
    },
    {
     "path": "mods/e4mc-neoforge-6.2.3.jar",
@@ -148,19 +148,19 @@
     "fileSize": 666469
    },
    {
-    "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+    "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
     "hashes": {
-     "sha1": "f1903e867a71cbdc3078caf957372b9959482cfb",
-     "sha512": "958747dc1914536e357512dd2f0b926f2ee936dace3f9a43a0e8eb51ae6f35b9c7359529ee48d2ac50d190b02b617d94d22eced202ecd3056494c71a4958b14b"
+     "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+     "sha512": "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/qyVF9oeo/versions/85fA7L1W/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar"
+     "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
     ],
-    "fileSize": 204230
+    "fileSize": 207659
    },
    {
     "path": "mods/particlerain-4.0.4+1.21.1-neoforge.jar",
@@ -208,19 +208,19 @@
     "fileSize": 1537453
    },
    {
-    "path": "mods/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+    "path": "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
     "hashes": {
-     "sha1": "137a878ed276a3dfab2715df1864d14f60bd3237",
-     "sha512": "0d0a2080c14a513962e9183aae028649b0d40514881481735141d7e137a3e9d5751f6c5468ace369bde09f81c15c06f76e3f8f5785f8c783fce2c26a4f3c4fbf"
+     "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+     "sha512": "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d"
     },
     "env": {
      "client": "required",
      "server": "unsupported"
     },
     "downloads": [
-     "https://cdn.modrinth.com/data/MPCX6s5C/versions/f9RkhlA0/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar"
+     "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
     ],
-    "fileSize": 1868196
+    "fileSize": 1870785
    },
    {
     "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
@@ -298,6 +298,21 @@
     "fileSize": 1240330
    },
    {
+    "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
+    "hashes": {
+     "sha1": "1228c7597c4b6cbaec10a090f9b5b471ca9042d4",
+     "sha512": "b9e59249f1fd2ad33c042561bdcebad74b3c1c82de86e4e11d0066e500c0c231ddf79487685367b47386370c8f7c763138ab5ba3f84d03e3b87667ecd2576dd1"
+    },
+    "env": {
+     "client": "required",
+     "server": "required"
+    },
+    "downloads": [
+     "https://cdn.modrinth.com/data/pZ2wrerK/versions/fu6N0NgM/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar"
+    ],
+    "fileSize": 861829
+   },
+   {
     "path": "mods/Vehicle-Unofficial-1.21.1.20260709.jar",
     "hashes": {
      "sha1": "a60973e1ae0b512a0719d36548aa6713215ac513",
@@ -311,6 +326,21 @@
      "https://cdn.modrinth.com/data/cIL71c6X/versions/t8STkNzh/Vehicle-Unofficial-1.21.1.20260709.jar"
     ],
     "fileSize": 4608217
+   },
+   {
+    "path": "tacz/cibr_gunspack_v0.3.zip",
+    "hashes": {
+     "sha1": "fbadb50d990eebdc565d2341e1d24dc718c82b6f",
+     "sha512": "a0c3f51a0089919b31e1b693deff9ab30bf36037502efea0329c381ff9e8039676bc3526c5ae84b5037a6477f10985bbddd478810424d18724fb2622f6111863"
+    },
+    "env": {
+     "client": "required",
+     "server": "required"
+    },
+    "downloads": [
+     "https://mediafilez.forgecdn.net/files/7280/896/%5BTacz1.1.7%2B%5DCIBR_GunsPack_v0.3_1.1.7.zip"
+    ],
+    "fileSize": 57546590
    }
   ],
   "dependencies": {
@@ -320,9 +350,9 @@
  },
  "world": {
   "file": "ongi-host-world.zip",
-  "sha1": "19052d486786e4c9786d4fb3cc52534b543b2d45",
-  "size": 53337551,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/19052d486786e4c9786d4fb3cc52534b543b2d45/ongi-host-world.zip"
+  "sha1": "042106cb12ecd9b9fce220bff7e148e3002f8611",
+  "size": 54819140,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/042106cb12ecd9b9fce220bff7e148e3002f8611/ongi-host-world.zip"
  },
  "extra": [
   {
@@ -332,5 +362,5 @@
    "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/e46eb138fbb13a12f37154fb4ec407d64b326475/framework-neoforge-1.21.1-0.13.11.jar"
   }
  ],
- "published": "2026-12-08T09:29:32.203Z"
+ "published": "2026-12-09T09:57:53.081Z"
 }
