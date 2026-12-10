@@ -1,9 +1,9 @@
 {
  "mod": {
   "file": "ongiclient-0.1.0.jar",
-  "sha1": "40c95f081896f21241f30b25ed62667f753c300c",
-  "size": 2730445,
-  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/40c95f081896f21241f30b25ed62667f753c300c/ongiclient-0.1.0.jar"
+  "sha1": "fafa9dcfd0c2bf6421d05ee4e49e9fd2d6bd39be",
+  "size": 2730508,
+  "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/fafa9dcfd0c2bf6421d05ee4e49e9fd2d6bd39be/ongiclient-0.1.0.jar"
  },
  "modpack": {
   "formatVersion": 1,
@@ -362,5 +362,5 @@
    "url": "https://raw.githubusercontent.com/kaipak1100900-coder/ongi-royal-update/main/files/e46eb138fbb13a12f37154fb4ec407d64b326475/framework-neoforge-1.21.1-0.13.11.jar"
   }
  ],
- "published": "2026-12-10T08:56:56.613Z"
+ "published": "2026-12-10T08:59:07.387Z"
 }
